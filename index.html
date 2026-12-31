@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mabo Games — Baixe nossos jogos</title>
-<meta name="description" content="Baixe Dead City e Life Sim, os jogos da Mabo Games para Android.">
+<meta name="description" content="Baixe Dead City e conheça os próximos jogos da Mabo Games: Life Sim, The Valley e Guitar Hero.">
 <style>
 *{box-sizing:border-box}
 body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;background:#050505;color:#f5f5f5;line-height:1.55}
@@ -19,9 +19,18 @@ h1{position:absolute;left:-9999px}
 .card{background:#111;border:2px solid #2a2a2a;border-radius:20px;padding:26px 24px 28px;display:flex;flex-direction:column}
 .card.dead{border-top:6px solid #ff2222}
 .card.life{border-top:6px solid #8cff00}
+.card.valley{border-top:6px solid #ff9d00}
+.card.guitar{border-top:6px solid #ffe600}
+.soon-art{border-radius:14px;min-height:190px;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;overflow:hidden;position:relative}
+.soon-art .art-title{font-size:2.1rem;font-weight:900;letter-spacing:2px;line-height:1.1;text-transform:uppercase}
+.valley .soon-art{background:linear-gradient(180deg,#2b1600 0%,#7a3b00 55%,#180d00 100%)}
+.valley .art-title{color:#ffe9b0;text-shadow:0 3px 0 #7a2d00,0 8px 24px rgba(0,0,0,.7)}
+.guitar .soon-art{background:radial-gradient(420px 220px at 50% 0%,rgba(255,230,0,.35),transparent 65%),linear-gradient(180deg,#1a1a1a,#050505)}
+.guitar .art-title{color:#fff;text-shadow:0 0 18px rgba(255,230,0,.8),0 3px 0 #b30000}
+.soon-badge{margin-top:auto;display:block;text-align:center;font-weight:800;font-size:1.2rem;padding:16px 20px;border-radius:14px;color:#f5f5f5;background:#262626;border:2px dashed #8a8a8a;letter-spacing:1px;text-transform:uppercase}
 .game-logo{width:100%;height:auto;border-radius:14px;display:block}
 h2{font-size:2rem;margin:10px 0 2px;letter-spacing:.5px}
-.dead h2{color:#ffcf3f}.life h2{color:#b6ff4d}
+.dead h2{color:#ffcf3f}.life h2{color:#b6ff4d}.valley h2{color:#ffb84d}.guitar h2{color:#ffe600}
 .genre{font-weight:700;text-transform:uppercase;letter-spacing:1.5px;font-size:.8rem;color:#bbb;margin:0 0 12px}
 .card p{color:#e8e8e8;margin:0 0 14px;font-size:1.05rem}
 ul{margin:0 0 22px;padding-left:20px;color:#ddd}
@@ -52,7 +61,6 @@ footer strong{color:#d8ffb0}
 <li>Mapas, ondas infinitas e Arena</li>
 <li>Cooperativo online com um amigo</li>
 <li>Armas, skins e loja completa</li>
-<li>Áudio 3D binaural — jogue de fone</li>
 </ul>
 <a class="btn" href="Dead_City.apk" download aria-label="Baixar Dead City para Android">Baixar Dead City</a>
 <p class="note">Android • instala uma vez e atualiza sozinho</p>
@@ -68,8 +76,21 @@ footer strong{color:#d8ffb0}
 <li>Necessidades, humor e relógio do dia</li>
 <li>Trabalhe, ganhe dinheiro e evolua</li>
 </ul>
-<a class="btn" href="Life_Sim.apk" download aria-label="Baixar Life Sim para Android">Baixar Life Sim</a>
-<p class="note">Android • instala uma vez e atualiza sozinho</p>
+<span class="soon-badge">Em breve</span>
+</section>
+<section class="card valley" aria-labelledby="titulo-valley">
+<div class="soon-art" role="img" aria-label="Arte do The Valley"><span class="art-title">The<br>Valley</span></div>
+<h2 id="titulo-valley">THE VALLEY</h2>
+<p class="genre">Novo jogo da Mabo Games</p>
+<p>Um novo mundo está sendo preparado. Em breve, mais novidades por aqui.</p>
+<span class="soon-badge">Em breve</span>
+</section>
+<section class="card guitar" aria-labelledby="titulo-guitar">
+<div class="soon-art" role="img" aria-label="Arte do Guitar Hero"><span class="art-title">Guitar<br>Hero</span></div>
+<h2 id="titulo-guitar">GUITAR HERO</h2>
+<p class="genre">Jogo de ritmo</p>
+<p>Prepare os dedos: o jogo de ritmo da Mabo Games está a caminho.</p>
+<span class="soon-badge">Em breve</span>
 </section>
 </div>
 </main>
